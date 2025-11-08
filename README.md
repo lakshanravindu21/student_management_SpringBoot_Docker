@@ -205,7 +205,7 @@ This project was developed for academic purposes — part of the **Spring Boot R
 
 ## 👨‍💻 Developer
 
-**👤 Galathura Nekathige Ravindu Lakshan**
+**👤 G.N Ravindu Lakshan**
 📧 [rlgalathura@gmail.com](mailto:rlgalathura@gmail.com)
 🪪 Student ID: ICT/21/880
 🎓 University of Sri Jayewardenepura – Faculty of Technology
